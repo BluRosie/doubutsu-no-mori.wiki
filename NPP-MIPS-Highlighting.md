@@ -1,6 +1,6 @@
 # NPP MIPS Highlighting
 
-See code block for XML to import to Notepad++.  Also attached as a file.  To use, just import in the User-Defined languages dialog box--will associate `.s` files with it automatically.
+See code block for XML to import to Notepad++.  To use, just import in the User-Defined languages dialog box--will associate `.s` files with it automatically.
 
 <details>
 <summary>XML (Click to drop down!)</summary>
