@@ -46,30 +46,29 @@ See code block for XML to import to Notepad++.  To use, just import in the User-
             <WordsStyle name="DEFAULT" fgColor="FFFFFF" bgColor="000000" fontName="-1" fontStyle="0" nesting="0" />
             <WordsStyle name="COMMENTS" fgColor="008000" bgColor="000000" fontName="-1" fontStyle="0" nesting="0" />
             <WordsStyle name="LINE COMMENTS" fgColor="008000" bgColor="000000" fontName="122513" fontStyle="0" nesting="0" />
-            <WordsStyle name="NUMBERS" fgColor="804000" bgColor="FFFFFF" fontName="-1" fontStyle="0" nesting="0" />
+            <WordsStyle name="NUMBERS" fgColor="FF0000" bgColor="000000" fontName="-1" fontStyle="0" nesting="0" />
             <WordsStyle name="KEYWORDS1" fgColor="0000FF" bgColor="000000" fontName="no" fontStyle="1" nesting="0" />
             <WordsStyle name="KEYWORDS2" fgColor="FF0000" bgColor="000000" fontName="0" fontStyle="1" nesting="0" />
             <WordsStyle name="KEYWORDS3" fgColor="FFFFFF" bgColor="000000" fontName="9040" fontStyle="1" nesting="0" />
             <WordsStyle name="KEYWORDS4" fgColor="0000FF" bgColor="000000" fontName="no" fontStyle="0" nesting="0" />
             <WordsStyle name="KEYWORDS5" fgColor="8080FF" bgColor="000000" fontName="-1" fontStyle="0" nesting="0" />
             <WordsStyle name="KEYWORDS6" fgColor="00FF00" bgColor="000000" fontName="-1" fontStyle="0" nesting="0" />
-            <WordsStyle name="KEYWORDS7" fgColor="000000" bgColor="000000" fontName="no" fontStyle="0" nesting="0" />
-            <WordsStyle name="KEYWORDS8" fgColor="000000" bgColor="FFFFFF" fontName="0" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS7" fgColor="FFFFFF" bgColor="000000" fontName="no" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS8" fgColor="FFFFFF" bgColor="000000" fontName="0" fontStyle="0" nesting="0" />
             <WordsStyle name="OPERATORS" fgColor="FFFFFF" bgColor="000000" fontStyle="1" nesting="0" />
             <WordsStyle name="FOLDER IN CODE1" fgColor="800080" bgColor="000000" fontName="0" fontStyle="0" nesting="0" />
             <WordsStyle name="FOLDER IN CODE2" fgColor="FFFFFF" bgColor="000000" fontName="utoCompletion\c.xml" fontStyle="0" nesting="0" />
-            <WordsStyle name="FOLDER IN COMMENT" fgColor="0080C0" bgColor="FFFFFF" fontName="-1" fontStyle="0" nesting="0" />
+            <WordsStyle name="FOLDER IN COMMENT" fgColor="0080C0" bgColor="000000" fontName="-1" fontStyle="0" nesting="0" />
             <WordsStyle name="DELIMITERS1" fgColor="ACACAC" bgColor="000000" fontName="-1" fontStyle="1" nesting="0" />
             <WordsStyle name="DELIMITERS2" fgColor="999999" bgColor="000000" fontName="-1" fontStyle="0" nesting="0" />
-            <WordsStyle name="DELIMITERS3" fgColor="004080" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS3" fgColor="1C1CFF" bgColor="000000" fontStyle="0" nesting="0" />
             <WordsStyle name="DELIMITERS4" fgColor="000000" bgColor="FFFFFF" fontName="-1" fontStyle="0" nesting="0" />
-            <WordsStyle name="DELIMITERS5" fgColor="0000FF" bgColor="FFFFFF" fontName="-1" fontStyle="1" nesting="0" />
+            <WordsStyle name="DELIMITERS5" fgColor="0000FF" bgColor="000000" fontName="-1" fontStyle="1" nesting="0" />
             <WordsStyle name="DELIMITERS6" fgColor="0080C0" bgColor="FFFFFF" fontName="-1" fontStyle="0" nesting="0" />
             <WordsStyle name="DELIMITERS7" fgColor="000000" bgColor="FFFFFF" fontName="C++" fontStyle="0" nesting="0" />
             <WordsStyle name="DELIMITERS8" fgColor="000000" bgColor="FFFFFF" fontStyle="0" nesting="0" />
         </Styles>
     </UserLang>
 </NotepadPlus>
-
 ```
 </details>
